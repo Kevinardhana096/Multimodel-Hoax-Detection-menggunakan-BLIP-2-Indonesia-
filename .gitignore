@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset & images
+dataset/blip2_dataset/
+dataset/datasetUMPOHoax.csv
+
+# Model files
+*.pt
+*.pth
+*.onnx
+
+# Training artifacts
+*.png
+*.json
+
+# Environment
+.env
